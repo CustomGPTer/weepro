@@ -12,6 +12,27 @@
 
 Wee Pro plays your own Wii discs and Wii homebrew on Android, built on the Dolphin core. Save named states, adjust graphics per game, play together over Wi-Fi or a hotspot, or use a second phone as a Bluetooth controller. No adverts, no account and no tracking.
 
+### Playing
+
+- **Dolphin core:** The leading Wii emulator, packaged for Android.
+- **Wii formats:** RVZ, ISO, WBFS and other Wii disc formats, plus homebrew in DOL or ELF.
+- **Named save states:** With previews where captured, plus rotating recovery snapshots.
+- **Graphics per game:** Adjust graphics and artwork from each game's card.
+
+### Playing together
+
+- **Wi-Fi or hotspot:** Each player needs the matching disc. Join by the host's QR code or room details.
+- **Host approval:** The host approves each guest before the room starts.
+- **Bluetooth controller:** Use a paired phone as Player 2's button pad.
+- **No server:** The phones talk directly to each other.
+
+### Your data
+
+- **Kept on your phone:** Game saves are kept in private storage.
+- **Backups:** Export a ZIP backup, verified before it is written.
+- **Control layouts:** Portrait and landscape touch layouts are included in backups.
+- **Share the app:** Save or share the signed app file with a friend.
+
 > **Please read before you download:** Playing copies of games you have no right to copy can break copyright law. [What the law says](https://torusapps.com/law/#weepro).
 
 ## Download the Wee Pro APK
